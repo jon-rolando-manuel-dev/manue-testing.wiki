@@ -19,7 +19,14 @@ Here is my first wiki, practicing my technical writing skills !!!
 
 #### Nephila Logo
 
-![](https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/nephila_logo.jpg)
+![Nephila Logo](https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/nephila_logo.jpg)
 
-![Logo](https://www.google.com/search?channel=fs&client=ubuntu&q=facebook+logo#vhid=OGVliePn_TdCPM&vssid=l)
-[facebook.com](https://www.facebook.com/)
+##### Udemy Certificate
+
+| Certificate Name | Links |
+--- | ---
+| Risk Management for Cybersecurity and IT Managers | <https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/UC-6e815762-47ca-4b86-930a-7fc079893dc2.pdf> |
+
+##### Mail
+
+[manueljonrolando@gmail.com](mailto:manueljonrolando@gmail.com)
