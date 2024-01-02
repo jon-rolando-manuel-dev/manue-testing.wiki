@@ -1,3 +1,10 @@
 # Overview
 
 Here is my first wiki, practicing my technical writing skills !!!
+
+# Instructions
+1. sample instruction number one
+2. sample instruction number two
+3. sample instruction number three
+4. sample instruction number four
+5. sample instruction number five
