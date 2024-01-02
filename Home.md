@@ -17,6 +17,9 @@ Here is my first wiki, practicing my technical writing skills !!!
 | Jon Doe | 22 | 1850 NA, Las Vegas Nevada, California, New York City |
 | Jon Doe Smith | 22 | 1720 Manila, Philippines |
 
+#### Nephila Logo
+
+![](https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/nephila_logo.jpg)
 
 ![Logo](https://www.google.com/search?channel=fs&client=ubuntu&q=facebook+logo#vhid=OGVliePn_TdCPM&vssid=l)
 [facebook.com](https://www.facebook.com/)
