@@ -39,7 +39,7 @@ Here is my first wiki, practicing my technical writing skills !!!
 # Youtube Link
 
 <div align="left">
-  <a href="https://www.youtube.com/watch?v=t0Q2otsqC4I" target="_blank">
-     <img src="https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/system-regular-26-play.png">
+  <a href="https://www.youtube.com/watch?v=t0Q2otsqC4I">
+     <img src="https://img.youtube.com/vi/t0Q2otsqC4I/0.jpg" style="width:100%;">
   </a>
 </div>
