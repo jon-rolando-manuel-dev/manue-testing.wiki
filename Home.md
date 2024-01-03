@@ -40,6 +40,6 @@ Here is my first wiki, practicing my technical writing skills !!!
 
 <div align="left">
   <a href="https://www.youtube.com/watch?v=t0Q2otsqC4I">
-     <img src="https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/nephila_logo.jpg">
+
   </a>
 </div>
