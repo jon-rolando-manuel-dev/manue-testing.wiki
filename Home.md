@@ -7,14 +7,14 @@
 
 Here is my first wiki, practicing my technical writing skills !!!
 
-## Instructions
+# Instructions
 1. sample instruction number one
 2. sample instruction number two
 3. sample instruction number three
 4. sample instruction number four
 5. sample instruction number five
 
-### Sample Table
+# Sample Table
 
 | Name | Age | Address |
 ---|---|---
@@ -22,16 +22,16 @@ Here is my first wiki, practicing my technical writing skills !!!
 | Jon Doe | 22 | 1850 NA, Las Vegas Nevada, California, New York City |
 | Jon Doe Smith | 22 | 1720 Manila, Philippines |
 
-#### Nephila Logo
+# Nephila Logo
 
 ![Nephila Logo](https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/nephila_logo.jpg)
 
-##### Udemy Certificate
+# Udemy Certificate
 
 | Certificate Name | Links |
 --- | ---
 | Risk Management for Cybersecurity and IT Managers | <https://github.com/jon-rolando-manuel-dev/manue-testing/blob/main/UC-6e815762-47ca-4b86-930a-7fc079893dc2.pdf> |
 
-##### Mail
+# Mail
 
 [manueljonrolando@gmail.com](mailto:manueljonrolando@gmail.com)
