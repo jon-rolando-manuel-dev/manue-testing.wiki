@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Overview](#Overview)
-2. [Sample Table](#Sample-Table)
-3. [Instructions](#Instructions)
+2. [Instructions](#Instructions)
+3. [Sample Table](#Sample-Table)
 
 # Overview
 
